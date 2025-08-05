@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penilaian Afektif Harian - SMP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+                 header {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: inline-block;              /* Supaya background-nya mengikuti ukuran logo */
+            background-color: #ffffff;         /* Warna latar belakang di belakang logo */
+            padding: 0px;                     /* Jarak di sekitar logo */
+            border-radius: 10px;               /* Biar agak membulat */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Bayangan halus */
+        }
+
+        .header-logo {
+            height: 80px;                      /* Ukuran logo */
+            display: block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+        }
+        
+        .card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .pulse-slow {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 min-h-screen">
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <img src="lg.png" alt="Logo Header" class="header-logo">
+        </div>
+    </header>
+    <header class="text-center py-8">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4">
+                📚 Penilaian Afektif Harian
+            </h1>
+            <p class="text-xl text-gray-600">
+                Refleksi Pembelajaran Siswa SMP
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 pb-12">
+        <!-- Hero Section -->
+        <section class="text-center mb-16">
+            <!-- Ilustrasi Anak Sekolah -->
+            <div class="mb-8 floating">
+                <svg class="w-64 h-64 mx-auto" viewBox="0 0 300 300" fill="none">
+                    <!-- Background Circle -->
+                    <circle cx="150" cy="150" r="140" fill="url(#gradient1)" opacity="0.1"/>
+                    
+                    <!-- Anak 1 -->
+                    <g transform="translate(80, 100)">
+                        <!-- Kepala -->
+                        <circle cx="30" cy="30" r="25" fill="#fbbf24"/>
+                        <!-- Rambut -->
+                        <path d="M10 15 Q30 5 50 15 Q45 8 30 8 Q15 8 10 15" fill="#374151"/>
+                        <!-- Mata -->
+                        <circle cx="23" cy="27" r="2" fill="#1f2937"/>
+                        <circle cx="37" cy="27" r="2" fill="#1f2937"/>
+                        <!-- Mulut senang -->
+                        <path d="M25 35 Q30 40 35 35" stroke="#1f2937" stroke-width="2" fill="none"/>
+                        <!-- Badan -->
+                        <rect x="15" y="55" width="30" height="40" rx="15" fill="#3b82f6"/>
+                        <!-- Tangan -->
+                        <circle cx="5" cy="65" r="6" fill="#fbbf24"/>
+                        <circle cx="55" cy="65" r="6" fill="#fbbf24"/>
+                        <!-- Kaki -->
+                        <rect x="20" y="95" width="8" height="20" rx="4" fill="#1f2937"/>
+                        <rect x="32" y="95" width="8" height="20" rx="4" fill="#1f2937"/>
+                        <!-- Buku -->
+                        <rect x="45" y="60" width="15" height="12" rx="2" fill="#ef4444"/>
+                    </g>
+                    
+                    <!-- Anak 2 -->
+                    <g transform="translate(180, 110)">
+                        <!-- Kepala -->
+                        <circle cx="30" cy="30" r="25" fill="#fbbf24"/>
+                        <!-- Rambut panjang -->
+                        <path d="M8 15 Q30 3 52 15 Q50 25 45 35 Q30 30 15 35 Q10 25 8 15" fill="#8b4513"/>
+                        <!-- Mata -->
+                        <circle cx="23" cy="27" r="2" fill="#1f2937"/>
+                        <circle cx="37" cy="27" r="2" fill="#1f2937"/>
+                        <!-- Mulut senang -->
+                        <path d="M25 35 Q30 40 35 35" stroke="#1f2937" stroke-width="2" fill="none"/>
+                        <!-- Badan -->
+                        <rect x="15" y="55" width="30" height="40" rx="15" fill="#ec4899"/>
+                        <!-- Tangan -->
+                        <circle cx="5" cy="65" r="6" fill="#fbbf24"/>
+                        <circle cx="55" cy="65" r="6" fill="#fbbf24"/>
+                        <!-- Kaki -->
+                        <rect x="20" y="95" width="8" height="20" rx="4" fill="#1f2937"/>
+                        <rect x="32" y="95" width="8" height="20" rx="4" fill="#1f2937"/>
+                        <!-- Tas -->
+                        <rect x="50" y="62" width="12" height="15" rx="2" fill="#10b981"/>
+                    </g>
+                    
+                    <!-- Dekorasi -->
+                    <circle cx="50" cy="80" r="4" fill="#f59e0b" opacity="0.7"/>
+                    <circle cx="250" cy="100" r="5" fill="#ef4444" opacity="0.7"/>
+                    <circle cx="70" cy="200" r="3" fill="#3b82f6" opacity="0.7"/>
+                    <circle cx="230" cy="220" r="4" fill="#10b981" opacity="0.7"/>
+                    
+                    <!-- Gradient Definition -->
+                    <defs>
+                        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea"/>
+                            <stop offset="100%" style="stop-color:#764ba2"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                Selamat Datang, Siswa Hebat! 🌟
+            </h2>
+            
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Mari kita refleksikan perasaan dan sikap belajarmu hari ini. 
+                Penilaian ini akan membantu kamu menjadi siswa yang lebih baik lagi! ✨
+            </p>
+        </section>
+
+        <!-- Petunjuk Pengisian -->
+        <section class="mb-16">
+            <div class="card rounded-3xl p-8 shadow-xl">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">
+                    📋 Petunjuk Pengisian
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">1️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Jawab dengan Jujur</h4>
+                                <p class="text-gray-600">Tidak ada jawaban yang salah. Yang penting adalah kejujuranmu dalam merefleksikan diri.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-green-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">2️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Pikirkan Hari Ini</h4>
+                                <p class="text-gray-600">Fokus pada pembelajaran dan aktivitas yang kamu lakukan hari ini di sekolah.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">3️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Isi Semua Pertanyaan</h4>
+                                <p class="text-gray-600">Pastikan kamu mengisi semua bagian dengan lengkap sebelum mengirim.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-yellow-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">4️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Tulis dengan Jelas</h4>
+                                <p class="text-gray-600">Untuk pertanyaan terbuka, tuliskan jawabanmu dengan kalimat yang jelas dan mudah dipahami.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-pink-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">5️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Waktu Pengisian</h4>
+                                <p class="text-gray-600">Penilaian ini membutuhkan waktu sekitar 5-10 menit. Tidak perlu terburu-buru.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-indigo-100 rounded-full p-3 flex-shrink-0">
+                                <span class="text-2xl">6️⃣</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2">Setelah Selesai</h4>
+                                <p class="text-gray-600">Klik tombol "Kirim" di akhir form. Jawabanmu akan tersimpan dengan aman.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yang Akan Dinilai -->
+        <section class="mb-16">
+            <div class="card rounded-3xl p-8 shadow-xl">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">
+                    🎯 Yang Akan Kamu Refleksikan
+                </h3>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center p-6 bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl">
+                        <div class="text-4xl mb-4">😊</div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Perasaan Belajar</h4>
+                        <p class="text-gray-600 text-sm">Bagaimana perasaanmu saat mengikuti pelajaran hari ini?</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-2xl">
+                        <div class="text-4xl mb-4">🤝</div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Sikap & Perilaku</h4>
+                        <p class="text-gray-600 text-sm">Seberapa baik sikapmu dalam berinteraksi dan belajar?</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl">
+                        <div class="text-4xl mb-4">💭</div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Refleksi Diri</h4>
+                        <p class="text-gray-600 text-sm">Apa yang sudah baik dan apa yang ingin kamu perbaiki?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center">
+            <div class="card rounded-3xl p-12 shadow-xl">
+                <div class="mb-8">
+                    <div class="inline-block bg-gradient-to-r from-purple-100 to-pink-100 rounded-full p-6 mb-6">
+                        <span class="text-6xl">🚀</span>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+                        Siap untuk Memulai?
+                    </h3>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                        Klik tombol di bawah ini untuk membuka form penilaian. 
+                        Ingat, ini adalah kesempatan untuk merefleksikan diri dan berkembang menjadi lebih baik! 💪
+                    </p>
+                </div>
+                
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScdv4Dp7aSSBcxQYHJGZ9FPG9danQ1LkIe4iv0_2qZvH6WA-w/viewform?usp=header" 
+                   target="_blank" 
+                   class="btn-primary text-white px-12 py-6 rounded-full text-xl font-bold shadow-2xl inline-block pulse-slow">
+                    📝 Isi Penilaian Sikap
+                </a>
+                
+                <p class="text-sm text-gray-500 mt-6">
+                    * Form akan terbuka di tab baru. Pastikan koneksi internetmu stabil.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-gray-500">
+        <p>&copy; 2024 Penilaian Afektif Harian - SMP</p>
+    </footer>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96a65d56a0720cea',t:'MTc1NDM5NzY0My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
